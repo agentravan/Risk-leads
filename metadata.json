@@ -1,0 +1,6 @@
+{
+  "name": "RiskPulse",
+  "description": "B2B commercial and corporate insurance lead discovery and cold email outreach automation for Harshit Bhardwaj.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
